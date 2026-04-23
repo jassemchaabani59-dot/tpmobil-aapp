@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.salesmanager.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/activity_home" />
+
+    <fragment
+        android:id="@+id/inventoryFragment"
+        android:name="com.example.salesmanager.InventoryFragment"
+        android:label="Inventory"
+        tools:layout="@layout/activity_inventory" />
+
+    <fragment
+        android:id="@+id/addProductFragment"
+        android:name="com.example.salesmanager.AddProductFragment"
+        android:label="Add Product"
+        tools:layout="@layout/activity_add_product" />
+
+    <fragment
+        android:id="@+id/saleFragment"
+        android:name="com.example.salesmanager.SaleFragment"
+        android:label="New Sale"
+        tools:layout="@layout/activity_new_sale" />
+
+    <fragment
+        android:id="@+id/editProductFragment"
+        android:name="com.example.salesmanager.EditProductFragment"
+        android:label="Edit Product"
+        tools:layout="@layout/activity_edit_product">
+        <argument
+            android:name="PRODUCT_ID"
+            app:argType="integer" />
+    </fragment>
+
+</navigation>
